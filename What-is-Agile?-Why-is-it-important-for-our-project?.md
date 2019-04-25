@@ -12,3 +12,17 @@ by Jonathan Rasmusson (Author)
 - We wanted to use this for our project to enable better management for our project, whilst focusing on delivering the Minimum Viable Product (MVP).
 - Using this, we wanted to have the flexibility on creating the feedback loop between the technology and the business requirements, valuing communication.
 
+**Who are we developing the product for?**
+In Agile, important to reinforce to teams that the product is developed for the USER :) We wanted to have the 'user' in mind throughout the whole process, this means having an eye to assess the user stories. 
+
+**This is an excellent quote about Agile vs. Waterfall approach to delivering software:**
+“Agile reminds us what software delivery looks like through the eyes of our customer, we are going to see how much of what we’ve traditionally served our customers is waste and how often we’ve missed what really counts— the regular delivery of working software.” - The Agile Samurai
+
+**What are our motivations for developing the product?**
+- To help the user solve a problem;
+- Address user painpoints;
+- Tackle a gap in the market;
+
+**How are we going to develop the product?**
+Agile
+
