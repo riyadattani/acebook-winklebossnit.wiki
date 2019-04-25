@@ -10,4 +10,5 @@ by Jonathan Rasmusson (Author)
 
 - Many organisations are deploying Agile methodologies for software development to react quickly to changing needs of the user. This requires valuing individuals and interactions over process and tools to develop great software, with feedback embedded throughout the whole software development lifecycle. 
 - We wanted to use this for our project to enable better management for our project, whilst focusing on delivering the Minimum Viable Product (MVP).
+- Using this, we wanted to have the flexibility on creating the feedback loop between the technology and the business requirements, valuing communication.
 
