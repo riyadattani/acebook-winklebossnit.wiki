@@ -6,6 +6,8 @@ Day 4: Execution Sprint 26/04/19:
 - We reviewed the feature to associate users to posts, date on posts and ordering posts - by reviewing this can sketching out dependencies, we were able to effectively allocate work.
 - As with all the other sprints, we decided to work in pairs towards a solutions, whilst making time for individual research when we got stuck
 
+[Link to our sketch of db structure:](https://drive.google.com/open?id=1hSo-OfbDpIB_uWehV1w992OZsX_W7ZDM)
+
 **Features tackled:**
 
 - Association of user to posts;
